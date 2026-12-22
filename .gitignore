@@ -1,0 +1,8 @@
+# binaries
+/server
+/go-add
+*.exe
+
+# local env
+.env
+.env.*
